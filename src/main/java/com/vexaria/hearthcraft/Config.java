@@ -1,4 +1,4 @@
-package com.vexaria.hearthcraftmod;
+package com.vexaria.hearthcraft;
 
 import java.util.List;
 
